@@ -5,9 +5,10 @@ An Android app that turns mood tracking into a garden. Every time you log how yo
 Individual capstone project for **Mobile Application Development** at the Amsterdam University of Applied Sciences (HvA), 2025. Grade: **8.0**.
 
 <p align="center">
-  <img src="screenshots/home.png" width="250" alt="Home screen">
-  <img src="screenshots/log-mood.png" width="250" alt="Log mood screen">
-  <img src="screenshots/garden.png" width="250" alt="Garden screen">
+  <img src="screenshots/home.png" width="200" alt="Home screen">
+  <img src="screenshots/log-mood.png" width="200" alt="Log mood screen">
+  <img src="screenshots/garden.png" width="200" alt="Garden screen">
+  <img src="screenshots/history.png" width="200" alt="History screen">
 </p>
 
 ## Features
@@ -15,7 +16,7 @@ Individual capstone project for **Mobile Application Development** at the Amster
 - **Home:** a greeting that changes with the time of day and a quick "Log Mood" button.
 - **Log mood:** choose from six moods (happy, calm, sad, anxious, angry, excited) and add an optional note.
 - **Garden:** each mood has its own plant pot, and the plant grows as you log that mood more often. Tap a plant to see how many times you logged it.
-- **History:** a calendar view of your earlier mood entries.
+- **History:** a calendar view of your earlier mood entries, with the time and note of each entry. Entries can be deleted.
 - **Cloud storage:** mood entries are saved in Firebase Firestore.
 
 ## Tech stack
